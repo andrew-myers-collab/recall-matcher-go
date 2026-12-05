@@ -1,0 +1,21 @@
+item_id,brand,description,upc,lot,best_by
+D-001,Demo Farms,Peanut Butter Creamy 16 oz,0 12345 67890 5,L2207,2027-03-01
+D-002,Sample Mills,Whole Wheat Flour 5 lb,099900000029,Q555,2027-06-15
+D-003,Demo Farms,Chicken Noodle Soup 14 oz,099900000051,S900,
+D-004,Demo Farms,Strawberry Jam 12 oz,099900000012,L4400,2027-01-10
+D-005,Sample Mills,Pancake Mix 32 oz,099900000036,,
+D-006,Sample Mills,Frozen Beef Dumplings 10 oz,12345,,
+D-007,Demo Farms,Granola Bars 8 ct,099900000043,L5500,2027-08-10
+D-008,Acme Pantry,Oat Bran 18 oz,099900000302,A100,2027-02-01
+D-009,Acme Pantry,Tuna Chunk Light 5 oz,099900000319,A101,2027-04-01
+D-010,Acme Pantry,Chocolate Chips 12 oz,099900000326,L2207,
+D-011,Example Foods,Black Beans 15 oz,099900000333,,2027-03-01
+D-012,Example Foods,Diced Tomatoes 14 oz,099900000340,E201,2027-05-05
+D-013,Example Foods,Green Beans 15 oz,099900000357,E202,2027-05-06
+D-014,Acme Pantry,Spaghetti 16 oz,099900000364,A102,2027-07-01
+D-015,Acme Pantry,Macaroni 16 oz,099900000371,A103,2027-07-02
+D-016,Example Foods,Corn 15 oz,099900000388,E203,2027-09-09
+D-017,Acme Pantry,Raisins 12 oz,099900000395,A104,2027-10-10
+D-018,Acme Pantry,Brown Sugar 2 lb,0 99980 00018 6,A105,
+D-019,Example Foods,Peas 15 oz,099980000193,E204,
+D-020,Acme Pantry,Honey 12 oz,099980000209,,

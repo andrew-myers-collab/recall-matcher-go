@@ -1,0 +1,20 @@
+The recall data is 10 days old. Refresh it before you rely on this check.
+HOLD LIST: do not put these items on the shelf
+
+[ ] X-01  Test Kitchen Lentil Soup 15 oz
+    lot ef-789  best by 2027-09-09  recall E-0001 (FDA)
+[ ] X-02  Test Kitchen Barley 2 lb
+    lot AB1  best by -  recall E-0002 (FDA)
+[ ] X-03  Test Kitchen Rolled Oats 42 oz
+    lot -  best by 2028-05-20  recall E-0003 (FDA)
+[ ] X-06  Test Kitchen Bean Dip 9 oz
+    lot -  best by -  recall E-0006 (FDA)
+[ ] X-07  Test Kitchen Salsa Verde 16 oz
+    lot Q-77  best by -  recall E-0007 (FDA)
+[ ] X-10  Test Kitchen Rice, Brown 2 lb
+    lot 1020  best by 03/01/2027  recall E-0009 (FDA)
+[ ] X-11  Mock & Sons Apple Butter 9 oz
+    lot -  best by -  recall E-0010 (FDA)
+
+Ask the coordinator about every item on this list.
+A clear result only means no match in the saved data.

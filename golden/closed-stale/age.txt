@@ -1,0 +1,3 @@
+FDA snapshot: fetched 2026-05-30, 8 days old.
+FSIS snapshot: fetched 2026-05-30, 8 days old.
+The recall data is 8 days old. Refresh it before you rely on this check.

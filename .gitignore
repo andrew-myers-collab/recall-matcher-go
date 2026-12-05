@@ -1,0 +1,12 @@
+# Go build output
+*.exe
+*.test
+*.out
+/recall-matcher-go
+/recallmatch
+demo-output.txt
+# editors
+.idea/
+.vscode/
+# golden regeneration (Python)
+__pycache__/

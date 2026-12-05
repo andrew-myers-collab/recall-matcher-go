@@ -1,0 +1,73 @@
+{
+  "today": "2026-05-30",
+  "include_closed": false,
+  "runs": {
+    "check.json": {
+      "args": [
+        "check",
+        "golden/edge-parsing/donation.csv",
+        "--format",
+        "json",
+        "--fda",
+        "golden/edge-parsing/fda.json",
+        "--fsis",
+        "golden/edge-parsing/fsis.json"
+      ],
+      "exit": 1,
+      "stderr": "The recall data is 10 days old. Refresh it before you rely on this check.\n"
+    },
+    "check.txt": {
+      "args": [
+        "check",
+        "golden/edge-parsing/donation.csv",
+        "--format",
+        "text",
+        "--fda",
+        "golden/edge-parsing/fda.json",
+        "--fsis",
+        "golden/edge-parsing/fsis.json"
+      ],
+      "exit": 1,
+      "stderr": ""
+    },
+    "check.csv": {
+      "args": [
+        "check",
+        "golden/edge-parsing/donation.csv",
+        "--format",
+        "csv",
+        "--fda",
+        "golden/edge-parsing/fda.json",
+        "--fsis",
+        "golden/edge-parsing/fsis.json"
+      ],
+      "exit": 1,
+      "stderr": "The recall data is 10 days old. Refresh it before you rely on this check.\n"
+    },
+    "holdlist.txt": {
+      "args": [
+        "holdlist",
+        "golden/edge-parsing/donation.csv",
+        "--fda",
+        "golden/edge-parsing/fda.json",
+        "--fsis",
+        "golden/edge-parsing/fsis.json"
+      ],
+      "exit": 1,
+      "stderr": ""
+    },
+    "age.txt": {
+      "args": [
+        "age",
+        "--fda",
+        "golden/edge-parsing/fda.json",
+        "--fsis",
+        "golden/edge-parsing/fsis.json",
+        "--today",
+        "2026-05-30"
+      ],
+      "exit": 0,
+      "stderr": ""
+    }
+  }
+}

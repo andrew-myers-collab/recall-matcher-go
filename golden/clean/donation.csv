@@ -1,0 +1,6 @@
+item_id,brand,description,upc,lot,best_by
+C-001,Acme Pantry,Honey 12 oz,099980000200,,
+C-002,Acme Pantry,Oat Bran 18 oz,099900000302,A100,2027-02-01
+C-003,Acme Pantry,Tuna Chunk Light 5 oz,099900000319,A101,2027-04-01
+C-004,Example Foods,Diced Tomatoes 14 oz,099900000340,E201,2027-05-05
+C-005,Acme Pantry,Spaghetti 16 oz,099900000364,A102,2027-07-01

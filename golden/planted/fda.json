@@ -1,0 +1,128 @@
+{
+ "meta": {
+  "last_updated": "2026-05-28"
+ },
+ "fetched": "2026-05-30",
+ "results": [
+  {
+   "recall_number": "F-0001-2026",
+   "status": "Ongoing",
+   "classification": "Class II",
+   "recalling_firm": "Demo Farms",
+   "product_description": "Demo Farms Peanut Butter Creamy 16 oz jar",
+   "code_info": "Lot L2207; UPC 012345678905; Best By 03/01/2027",
+   "reason_for_recall": "Synthetic reason for the demo.",
+   "report_date": "20260515"
+  },
+  {
+   "recall_number": "F-0002-2026",
+   "status": "Ongoing",
+   "classification": "Class II",
+   "recalling_firm": "Sample Mills",
+   "product_description": "Sample Mills Whole Wheat Flour 5 lb bag",
+   "code_info": "Lot M0001; UPC 00099900000029; Best By 06/15/2027",
+   "reason_for_recall": "Synthetic reason for the demo.",
+   "report_date": "20260518"
+  },
+  {
+   "recall_number": "F-0003-2026",
+   "status": "Ongoing",
+   "classification": "Class II",
+   "recalling_firm": "Demo Farms",
+   "product_description": "Demo Farms Strawberry Jam 12 oz",
+   "code_info": "Lots L3301, L3302; UPC 099900000012",
+   "reason_for_recall": "Synthetic reason for the demo.",
+   "report_date": "20260520"
+  },
+  {
+   "recall_number": "F-0004-2026",
+   "status": "Ongoing",
+   "classification": "Class I",
+   "recalling_firm": "Sample Mills",
+   "product_description": "Sample Mills Pancake Mix 32 oz box",
+   "code_info": "Lot L100-L120; UPC 099900000036",
+   "reason_for_recall": "Synthetic reason for the demo.",
+   "report_date": "20260521"
+  },
+  {
+   "recall_number": "F-0005-2026",
+   "status": "Terminated",
+   "classification": "Class II",
+   "recalling_firm": "Demo Farms",
+   "product_description": "Demo Farms Granola Bars 8 ct",
+   "code_info": "Lot L5500; UPC 099900000043; Best By AUG 2027",
+   "reason_for_recall": "Synthetic reason for the demo.",
+   "report_date": "20260301"
+  },
+  {
+   "recall_number": "F-0006-2026",
+   "status": "Ongoing",
+   "classification": "Class II",
+   "recalling_firm": "Sample Mills",
+   "product_description": "Sample Mills Rice Crackers 7 oz",
+   "code_info": "Lot L2207; UPC 099900000067; Best By 2027-03-01",
+   "reason_for_recall": "Synthetic reason for the demo.",
+   "report_date": "20260522"
+  },
+  {
+   "recall_number": "F-0007-2026",
+   "status": "Ongoing",
+   "classification": "Class II",
+   "recalling_firm": "Demo Farms",
+   "product_description": "Demo Farms Tomato Sauce 24 oz",
+   "code_info": "Lot T7001 and T7002; UPC 099900000074; Best By MAR 15 2027",
+   "reason_for_recall": "Synthetic reason for the demo.",
+   "report_date": "20260523"
+  },
+  {
+   "recall_number": "F-0008-2026",
+   "status": "Ongoing",
+   "classification": "Class II",
+   "recalling_firm": "Sample Mills",
+   "product_description": "Sample Mills Oat Cereal 12 oz",
+   "code_info": "Batch O8800/O8801; UPC 099900000081; Best By 11/30/27",
+   "reason_for_recall": "Synthetic reason for the demo.",
+   "report_date": "20260524"
+  },
+  {
+   "recall_number": "F-0009-2026",
+   "status": "Ongoing",
+   "classification": "Class III",
+   "recalling_firm": "Demo Farms",
+   "product_description": "Demo Farms Apple Juice 64 oz",
+   "code_info": "L#J9100; UPC 099900000098",
+   "reason_for_recall": "Synthetic reason for the demo.",
+   "report_date": "20260525"
+  },
+  {
+   "recall_number": "F-0010-2026",
+   "status": "Ongoing",
+   "classification": "Class II",
+   "recalling_firm": "Sample Mills",
+   "product_description": "Sample Mills Corn Muffin Mix 15 oz",
+   "code_info": "Codes: C1010, C1011; UPC 099900000104; Best By 12/01/2027",
+   "reason_for_recall": "Synthetic reason for the demo.",
+   "report_date": "20260526"
+  },
+  {
+   "recall_number": "F-0011-2026",
+   "status": "Ongoing",
+   "classification": "Class II",
+   "recalling_firm": "Demo Farms",
+   "product_description": "Demo Farms Pickles 32 oz",
+   "code_info": "Lot P1111; UPC 099900000111",
+   "reason_for_recall": "Synthetic reason for the demo.",
+   "report_date": "20260527"
+  },
+  {
+   "recall_number": "F-0012-2026",
+   "status": "Ongoing",
+   "classification": "Class II",
+   "recalling_firm": "Sample Mills",
+   "product_description": "Sample Mills Brown Rice 2 lb",
+   "code_info": "Lot R1212; UPC 099900000128; Best By JANUARY 2028",
+   "reason_for_recall": "Synthetic reason for the demo.",
+   "report_date": "20260528"
+  }
+ ]
+}

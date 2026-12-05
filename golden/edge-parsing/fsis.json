@@ -1,0 +1,12 @@
+[
+ {"field_recall_number": "X-100", "field_title": "Fake Co Recalls Chili Beans",
+  "field_product_items": "<p>Chili beans.</p>", "field_recall_classification": "Class II",
+  "field_recall_date": "2026-05-11", "field_active_notice": true},
+ {"field_recall_number": "X-101", "field_title": "Test Kitchen Recalls Seaweed Snacks Products",
+  "field_product_items": "Seaweed snacks 1 oz. UPC 099900000999.", "field_recall_classification": "Class I",
+  "field_recall_date": "2026-05-12", "field_active_notice": false},
+ {"field_recall_number": "X-102", "field_title": "Test Kitchen Recalls Lentil Soup",
+  "field_product_items": null, "field_recall_classification": "Class II",
+  "field_recall_date": "2026-05-12", "field_active_notice": "Yes"},
+ {}
+]

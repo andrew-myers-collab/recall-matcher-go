@@ -1,0 +1,7 @@
+Checked 5 items against 12 FDA and 6 USDA recalls. HOLD 0, CHECK 0, REVIEW 0, clear 5.
+
+
+Notes:
+NOTE C-001 KEY002: the UPC check digit is wrong. Check that the UPC was typed correctly. The tool still used it.
+
+A clear result only means no match in the saved data.

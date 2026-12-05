@@ -1,0 +1,32 @@
+{
+  "checked": 5,
+  "snapshots": {
+    "fda": {
+      "file": "golden/clean/fda.json",
+      "fetched": "2026-05-30",
+      "records": 12,
+      "age_days": 0
+    },
+    "fsis": {
+      "file": "golden/clean/fsis.json",
+      "fetched": "2026-05-30",
+      "records": 6,
+      "age_days": 0
+    }
+  },
+  "results": [],
+  "warnings": [
+    {
+      "item_id": "C-001",
+      "code": "KEY002",
+      "message": "the UPC check digit is wrong. Check that the UPC was typed correctly. The tool still used it."
+    }
+  ],
+  "summary": {
+    "HOLD": 0,
+    "CHECK": 0,
+    "REVIEW": 0,
+    "clear": 5
+  },
+  "note": "A clear result only means no match in the saved data."
+}

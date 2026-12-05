@@ -1,0 +1,57 @@
+{
+ "fetched": "2026-05-30",
+ "results": [
+  {
+   "field_recall_number": "001-2026",
+   "field_title": "Demo Farms Recalls Chicken Noodle Soup Products",
+   "field_product_items": "Demo Farms Chicken Noodle Soup 14 oz can. UPC 099900000051.",
+   "field_recall_classification": "Class I",
+   "field_recall_reason": "Synthetic reason for the demo.",
+   "field_recall_date": "2026-05-10",
+   "field_active_notice": "True"
+  },
+  {
+   "field_recall_number": "002-2026",
+   "field_title": "Sample Mills Recalls Frozen Beef Dumplings",
+   "field_product_items": "",
+   "field_recall_classification": "Class II",
+   "field_recall_reason": "Synthetic reason for the demo.",
+   "field_recall_date": "2026-05-12",
+   "field_active_notice": "True"
+  },
+  {
+   "field_recall_number": "003-2026",
+   "field_title": "Demo Farms Recalls Turkey Sausage Products",
+   "field_product_items": "Turkey sausage. UPC 099900000203.",
+   "field_recall_classification": "Class I",
+   "field_recall_reason": "Synthetic reason for the demo.",
+   "field_recall_date": "2026-04-02",
+   "field_active_notice": "False"
+  },
+  {
+   "field_recall_number": "004-2026",
+   "field_title": "Example Foods Recalls Pork Tamales",
+   "field_product_items": "UPC 099900000210; Lot T220",
+   "field_recall_classification": "Class I",
+   "field_recall_reason": "Synthetic reason for the demo.",
+   "field_recall_date": "2026-05-14",
+   "field_active_notice": "True"
+  },
+  {
+   "field_recall_number": "005-2026",
+   "field_title": "Example Foods Recalls Ham Slices",
+   "field_product_items": "<p>Sliced ham.</p><p>UPC 099900000227</p>",
+   "field_recall_classification": "Class I",
+   "field_recall_reason": "Synthetic reason for the demo.",
+   "field_recall_date": "2026-05-16",
+   "field_active_notice": "True",
+   "field_extra_note": "ignored"
+  },
+  {
+   "field_recall_number": "006-2026",
+   "field_title": "Example Foods Recalls Meatballs",
+   "field_product_items": "",
+   "field_active_notice": "True"
+  }
+ ]
+}

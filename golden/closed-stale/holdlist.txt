@@ -1,0 +1,14 @@
+The recall data is 8 days old. Refresh it before you rely on this check.
+HOLD LIST: do not put these items on the shelf
+
+[ ] D-001  Demo Farms Peanut Butter Creamy 16 oz
+    lot L2207  best by 2027-03-01  recall F-0001-2026 (FDA)
+[ ] D-002  Sample Mills Whole Wheat Flour 5 lb
+    lot Q555  best by 2027-06-15  recall F-0002-2026 (FDA)
+[ ] D-003  Demo Farms Chicken Noodle Soup 14 oz
+    lot S900  best by -  recall 001-2026 (FSIS)
+[ ] D-007  Demo Farms Granola Bars 8 ct
+    lot L5500  best by 2027-08-10  recall F-0005-2026 (FDA)
+
+Ask the coordinator about every item on this list.
+A clear result only means no match in the saved data.

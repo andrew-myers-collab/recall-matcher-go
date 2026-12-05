@@ -1,0 +1,6 @@
+HOLD LIST: do not put these items on the shelf
+
+No items to hold.
+
+Ask the coordinator about every item on this list.
+A clear result only means no match in the saved data.

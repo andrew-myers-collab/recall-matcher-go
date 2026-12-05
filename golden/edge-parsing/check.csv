@@ -1,0 +1,19 @@
+item_id,level,recall_id,source,keys,message
+X-01,HOLD,E-0001,FDA,ULN,HOLD  X-01 Test Kitchen Lentil Soup 15 oz: matches recall E-0001 (Class II). Do not put it on the shelf. Ask the coordinator.
+X-02,HOLD,E-0002,FDA,ULN,HOLD  X-02 Test Kitchen Barley 2 lb: matches recall E-0002 (Class I). Do not put it on the shelf. Ask the coordinator.
+X-03,HOLD,E-0003,FDA,UDN,HOLD  X-03 Test Kitchen Rolled Oats 42 oz: matches recall E-0003 (Class II). Do not put it on the shelf. Ask the coordinator.
+X-06,HOLD,E-0006,FDA,UN,HOLD  X-06 Test Kitchen Bean Dip 9 oz: matches recall E-0006 (Class II). Do not put it on the shelf. Ask the coordinator.
+X-07,HOLD,E-0007,FDA,ULN,HOLD  X-07 Test Kitchen Salsa Verde 16 oz: matches recall E-0007 (Class II). Do not put it on the shelf. Ask the coordinator.
+X-10,HOLD,E-0009,FDA,ULN,"HOLD  X-10 Test Kitchen Rice, Brown 2 lb: matches recall E-0009 (Class II). Do not put it on the shelf. Ask the coordinator."
+X-11,HOLD,E-0010,FDA,UN,HOLD  X-11 Mock & Sons Apple Butter 9 oz: matches recall E-0010 (Class II). Do not put it on the shelf. Ask the coordinator.
+X-01,CHECK,E-0011,FDA,UN,CHECK X-01 Test Kitchen Lentil Soup 15 oz: the product is on recall E-0011 (Class II) for some lots. Read the lot on the package: the recall lists ZZ900.
+X-04,CHECK,E-0004,FDA,UN,"CHECK X-04 Test Kitchen Rye Crisps 8 oz: the product is on recall E-0004 for some lots and dates. Read the lot and date on the package and compare: the recall lists lots R44, 77Z; dates 2027-03-15."
+X-05,CHECK,E-0005,FDA,UN,"CHECK X-05 Test Kitchen Fig Bars 10 oz: the product is on recall E-0005 (Class III) for some dates. Read the lot and date on the package and compare: the recall lists dates 2027-01-02, 2028-01."
+X-12,CHECK,E-0011,FDA,UN,CHECK X-12 Test Kitchen Lentil Soup 15 oz: the product is on recall E-0011 (Class II) for some lots. Read the lot on the package: the recall lists ZZ900.
+X-12,CHECK,E-0001,FDA,UN,"CHECK X-12 Test Kitchen Lentil Soup 15 oz: the product is on recall E-0001 (Class II) for some lots. Read the lot on the package: the recall lists AB123, CD456, EF-789."
+X-01,REVIEW,X-102,FSIS,N,REVIEW X-01 Test Kitchen Lentil Soup 15 oz: the name looks like recall X-102 (Class II) but no product code matches.
+X-02,REVIEW,E-0009,FDA,N,REVIEW X-02 Test Kitchen Barley 2 lb: the name looks like recall E-0009 (Class II) but no product code matches.
+X-08,REVIEW,X-100,FSIS,N,REVIEW X-08 Fake Co Chili Beans 15 oz: the name looks like recall X-100 (Class II) but no product code matches.
+X-10,REVIEW,E-0002,FDA,N,"REVIEW X-10 Test Kitchen Rice, Brown 2 lb: the name looks like recall E-0002 (Class I) but no product code matches."
+X-12,REVIEW,X-102,FSIS,N,REVIEW X-12 Test Kitchen Lentil Soup 15 oz: the name looks like recall X-102 (Class II) but no product code matches.
+X-13,REVIEW,E-0012,FDA,N,REVIEW X-13 Test Kitchen Corn Flakes 12 oz: the name looks like recall E-0012 (Class II) but no product code matches.

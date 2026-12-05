@@ -1,0 +1,73 @@
+{
+  "today": "2026-05-30",
+  "include_closed": false,
+  "runs": {
+    "check.json": {
+      "args": [
+        "check",
+        "golden/clean/donation.csv",
+        "--format",
+        "json",
+        "--fda",
+        "golden/clean/fda.json",
+        "--fsis",
+        "golden/clean/fsis.json"
+      ],
+      "exit": 0,
+      "stderr": ""
+    },
+    "check.txt": {
+      "args": [
+        "check",
+        "golden/clean/donation.csv",
+        "--format",
+        "text",
+        "--fda",
+        "golden/clean/fda.json",
+        "--fsis",
+        "golden/clean/fsis.json"
+      ],
+      "exit": 0,
+      "stderr": ""
+    },
+    "check.csv": {
+      "args": [
+        "check",
+        "golden/clean/donation.csv",
+        "--format",
+        "csv",
+        "--fda",
+        "golden/clean/fda.json",
+        "--fsis",
+        "golden/clean/fsis.json"
+      ],
+      "exit": 0,
+      "stderr": ""
+    },
+    "holdlist.txt": {
+      "args": [
+        "holdlist",
+        "golden/clean/donation.csv",
+        "--fda",
+        "golden/clean/fda.json",
+        "--fsis",
+        "golden/clean/fsis.json"
+      ],
+      "exit": 0,
+      "stderr": ""
+    },
+    "age.txt": {
+      "args": [
+        "age",
+        "--fda",
+        "golden/clean/fda.json",
+        "--fsis",
+        "golden/clean/fsis.json",
+        "--today",
+        "2026-05-30"
+      ],
+      "exit": 0,
+      "stderr": ""
+    }
+  }
+}

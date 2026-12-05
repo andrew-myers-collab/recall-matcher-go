@@ -1,0 +1,111 @@
+{
+  "checked": 20,
+  "snapshots": {
+    "fda": {
+      "file": "golden/planted/fda.json",
+      "fetched": "2026-05-30",
+      "records": 12,
+      "age_days": 0
+    },
+    "fsis": {
+      "file": "golden/planted/fsis.json",
+      "fetched": "2026-05-30",
+      "records": 6,
+      "age_days": 0
+    }
+  },
+  "results": [
+    {
+      "item_id": "D-001",
+      "level": "HOLD",
+      "recall_id": "F-0001-2026",
+      "source": "FDA",
+      "keys": [
+        "U",
+        "L",
+        "D",
+        "N"
+      ],
+      "message": "HOLD  D-001 Demo Farms Peanut Butter Creamy 16 oz: matches recall F-0001-2026 (Class II). Do not put it on the shelf. Ask the coordinator."
+    },
+    {
+      "item_id": "D-002",
+      "level": "HOLD",
+      "recall_id": "F-0002-2026",
+      "source": "FDA",
+      "keys": [
+        "U",
+        "D",
+        "N"
+      ],
+      "message": "HOLD  D-002 Sample Mills Whole Wheat Flour 5 lb: matches recall F-0002-2026 (Class II). Do not put it on the shelf. Ask the coordinator."
+    },
+    {
+      "item_id": "D-003",
+      "level": "HOLD",
+      "recall_id": "001-2026",
+      "source": "FSIS",
+      "keys": [
+        "U",
+        "N"
+      ],
+      "message": "HOLD  D-003 Demo Farms Chicken Noodle Soup 14 oz: matches recall 001-2026 (Class I). Do not put it on the shelf. Ask the coordinator."
+    },
+    {
+      "item_id": "D-004",
+      "level": "CHECK",
+      "recall_id": "F-0003-2026",
+      "source": "FDA",
+      "keys": [
+        "U",
+        "N"
+      ],
+      "message": "CHECK D-004 Demo Farms Strawberry Jam 12 oz: the product is on recall F-0003-2026 (Class II) for some lots. Read the lot on the package: the recall lists L3301, L3302."
+    },
+    {
+      "item_id": "D-005",
+      "level": "CHECK",
+      "recall_id": "F-0004-2026",
+      "source": "FDA",
+      "keys": [
+        "U",
+        "N"
+      ],
+      "message": "CHECK D-005 Sample Mills Pancake Mix 32 oz: the product is on recall F-0004-2026 (Class I) for some lots. Read the lot on the package: the recall lists L100-L120."
+    },
+    {
+      "item_id": "D-006",
+      "level": "REVIEW",
+      "recall_id": "002-2026",
+      "source": "FSIS",
+      "keys": [
+        "N"
+      ],
+      "message": "REVIEW D-006 Sample Mills Frozen Beef Dumplings 10 oz: the name looks like recall 002-2026 (Class II) but no product code matches."
+    }
+  ],
+  "warnings": [
+    {
+      "item_id": "D-003",
+      "code": "KEY002",
+      "message": "the UPC check digit is wrong. Check that the UPC was typed correctly. The tool still used it."
+    },
+    {
+      "item_id": "D-005",
+      "code": "KEY003",
+      "message": "recall F-0004-2026 lists a lot range. The tool does not expand ranges. Check by hand."
+    },
+    {
+      "item_id": "D-006",
+      "code": "KEY001",
+      "message": "the UPC is empty or is not 8, 12, 13, or 14 digits, so the tool cannot match it by product code. Compare the name by hand."
+    }
+  ],
+  "summary": {
+    "HOLD": 3,
+    "CHECK": 2,
+    "REVIEW": 1,
+    "clear": 14
+  },
+  "note": "A clear result only means no match in the saved data."
+}

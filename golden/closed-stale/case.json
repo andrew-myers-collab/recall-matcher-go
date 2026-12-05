@@ -1,0 +1,77 @@
+{
+  "today": "2026-06-07",
+  "include_closed": true,
+  "runs": {
+    "check.json": {
+      "args": [
+        "check",
+        "golden/closed-stale/donation.csv",
+        "--format",
+        "json",
+        "--fda",
+        "golden/closed-stale/fda.json",
+        "--fsis",
+        "golden/closed-stale/fsis.json",
+        "--include-closed"
+      ],
+      "exit": 1,
+      "stderr": "The recall data is 8 days old. Refresh it before you rely on this check.\n"
+    },
+    "check.txt": {
+      "args": [
+        "check",
+        "golden/closed-stale/donation.csv",
+        "--format",
+        "text",
+        "--fda",
+        "golden/closed-stale/fda.json",
+        "--fsis",
+        "golden/closed-stale/fsis.json",
+        "--include-closed"
+      ],
+      "exit": 1,
+      "stderr": ""
+    },
+    "check.csv": {
+      "args": [
+        "check",
+        "golden/closed-stale/donation.csv",
+        "--format",
+        "csv",
+        "--fda",
+        "golden/closed-stale/fda.json",
+        "--fsis",
+        "golden/closed-stale/fsis.json",
+        "--include-closed"
+      ],
+      "exit": 1,
+      "stderr": "The recall data is 8 days old. Refresh it before you rely on this check.\n"
+    },
+    "holdlist.txt": {
+      "args": [
+        "holdlist",
+        "golden/closed-stale/donation.csv",
+        "--fda",
+        "golden/closed-stale/fda.json",
+        "--fsis",
+        "golden/closed-stale/fsis.json",
+        "--include-closed"
+      ],
+      "exit": 1,
+      "stderr": ""
+    },
+    "age.txt": {
+      "args": [
+        "age",
+        "--fda",
+        "golden/closed-stale/fda.json",
+        "--fsis",
+        "golden/closed-stale/fsis.json",
+        "--today",
+        "2026-06-07"
+      ],
+      "exit": 0,
+      "stderr": ""
+    }
+  }
+}

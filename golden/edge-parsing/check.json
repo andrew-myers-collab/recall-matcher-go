@@ -1,0 +1,245 @@
+{
+  "checked": 13,
+  "snapshots": {
+    "fda": {
+      "file": "golden/edge-parsing/fda.json",
+      "fetched": "2026-05-20",
+      "records": 12,
+      "age_days": 10
+    },
+    "fsis": {
+      "file": "golden/edge-parsing/fsis.json",
+      "fetched": null,
+      "records": 4,
+      "age_days": null
+    }
+  },
+  "results": [
+    {
+      "item_id": "X-01",
+      "level": "HOLD",
+      "recall_id": "E-0001",
+      "source": "FDA",
+      "keys": [
+        "U",
+        "L",
+        "N"
+      ],
+      "message": "HOLD  X-01 Test Kitchen Lentil Soup 15 oz: matches recall E-0001 (Class II). Do not put it on the shelf. Ask the coordinator."
+    },
+    {
+      "item_id": "X-02",
+      "level": "HOLD",
+      "recall_id": "E-0002",
+      "source": "FDA",
+      "keys": [
+        "U",
+        "L",
+        "N"
+      ],
+      "message": "HOLD  X-02 Test Kitchen Barley 2 lb: matches recall E-0002 (Class I). Do not put it on the shelf. Ask the coordinator."
+    },
+    {
+      "item_id": "X-03",
+      "level": "HOLD",
+      "recall_id": "E-0003",
+      "source": "FDA",
+      "keys": [
+        "U",
+        "D",
+        "N"
+      ],
+      "message": "HOLD  X-03 Test Kitchen Rolled Oats 42 oz: matches recall E-0003 (Class II). Do not put it on the shelf. Ask the coordinator."
+    },
+    {
+      "item_id": "X-06",
+      "level": "HOLD",
+      "recall_id": "E-0006",
+      "source": "FDA",
+      "keys": [
+        "U",
+        "N"
+      ],
+      "message": "HOLD  X-06 Test Kitchen Bean Dip 9 oz: matches recall E-0006 (Class II). Do not put it on the shelf. Ask the coordinator."
+    },
+    {
+      "item_id": "X-07",
+      "level": "HOLD",
+      "recall_id": "E-0007",
+      "source": "FDA",
+      "keys": [
+        "U",
+        "L",
+        "N"
+      ],
+      "message": "HOLD  X-07 Test Kitchen Salsa Verde 16 oz: matches recall E-0007 (Class II). Do not put it on the shelf. Ask the coordinator."
+    },
+    {
+      "item_id": "X-10",
+      "level": "HOLD",
+      "recall_id": "E-0009",
+      "source": "FDA",
+      "keys": [
+        "U",
+        "L",
+        "N"
+      ],
+      "message": "HOLD  X-10 Test Kitchen Rice, Brown 2 lb: matches recall E-0009 (Class II). Do not put it on the shelf. Ask the coordinator."
+    },
+    {
+      "item_id": "X-11",
+      "level": "HOLD",
+      "recall_id": "E-0010",
+      "source": "FDA",
+      "keys": [
+        "U",
+        "N"
+      ],
+      "message": "HOLD  X-11 Mock & Sons Apple Butter 9 oz: matches recall E-0010 (Class II). Do not put it on the shelf. Ask the coordinator."
+    },
+    {
+      "item_id": "X-01",
+      "level": "CHECK",
+      "recall_id": "E-0011",
+      "source": "FDA",
+      "keys": [
+        "U",
+        "N"
+      ],
+      "message": "CHECK X-01 Test Kitchen Lentil Soup 15 oz: the product is on recall E-0011 (Class II) for some lots. Read the lot on the package: the recall lists ZZ900."
+    },
+    {
+      "item_id": "X-04",
+      "level": "CHECK",
+      "recall_id": "E-0004",
+      "source": "FDA",
+      "keys": [
+        "U",
+        "N"
+      ],
+      "message": "CHECK X-04 Test Kitchen Rye Crisps 8 oz: the product is on recall E-0004 for some lots and dates. Read the lot and date on the package and compare: the recall lists lots R44, 77Z; dates 2027-03-15."
+    },
+    {
+      "item_id": "X-05",
+      "level": "CHECK",
+      "recall_id": "E-0005",
+      "source": "FDA",
+      "keys": [
+        "U",
+        "N"
+      ],
+      "message": "CHECK X-05 Test Kitchen Fig Bars 10 oz: the product is on recall E-0005 (Class III) for some dates. Read the lot and date on the package and compare: the recall lists dates 2027-01-02, 2028-01."
+    },
+    {
+      "item_id": "X-12",
+      "level": "CHECK",
+      "recall_id": "E-0011",
+      "source": "FDA",
+      "keys": [
+        "U",
+        "N"
+      ],
+      "message": "CHECK X-12 Test Kitchen Lentil Soup 15 oz: the product is on recall E-0011 (Class II) for some lots. Read the lot on the package: the recall lists ZZ900."
+    },
+    {
+      "item_id": "X-12",
+      "level": "CHECK",
+      "recall_id": "E-0001",
+      "source": "FDA",
+      "keys": [
+        "U",
+        "N"
+      ],
+      "message": "CHECK X-12 Test Kitchen Lentil Soup 15 oz: the product is on recall E-0001 (Class II) for some lots. Read the lot on the package: the recall lists AB123, CD456, EF-789."
+    },
+    {
+      "item_id": "X-01",
+      "level": "REVIEW",
+      "recall_id": "X-102",
+      "source": "FSIS",
+      "keys": [
+        "N"
+      ],
+      "message": "REVIEW X-01 Test Kitchen Lentil Soup 15 oz: the name looks like recall X-102 (Class II) but no product code matches."
+    },
+    {
+      "item_id": "X-02",
+      "level": "REVIEW",
+      "recall_id": "E-0009",
+      "source": "FDA",
+      "keys": [
+        "N"
+      ],
+      "message": "REVIEW X-02 Test Kitchen Barley 2 lb: the name looks like recall E-0009 (Class II) but no product code matches."
+    },
+    {
+      "item_id": "X-08",
+      "level": "REVIEW",
+      "recall_id": "X-100",
+      "source": "FSIS",
+      "keys": [
+        "N"
+      ],
+      "message": "REVIEW X-08 Fake Co Chili Beans 15 oz: the name looks like recall X-100 (Class II) but no product code matches."
+    },
+    {
+      "item_id": "X-10",
+      "level": "REVIEW",
+      "recall_id": "E-0002",
+      "source": "FDA",
+      "keys": [
+        "N"
+      ],
+      "message": "REVIEW X-10 Test Kitchen Rice, Brown 2 lb: the name looks like recall E-0002 (Class I) but no product code matches."
+    },
+    {
+      "item_id": "X-12",
+      "level": "REVIEW",
+      "recall_id": "X-102",
+      "source": "FSIS",
+      "keys": [
+        "N"
+      ],
+      "message": "REVIEW X-12 Test Kitchen Lentil Soup 15 oz: the name looks like recall X-102 (Class II) but no product code matches."
+    },
+    {
+      "item_id": "X-13",
+      "level": "REVIEW",
+      "recall_id": "E-0012",
+      "source": "FDA",
+      "keys": [
+        "N"
+      ],
+      "message": "REVIEW X-13 Test Kitchen Corn Flakes 12 oz: the name looks like recall E-0012 (Class II) but no product code matches."
+    }
+  ],
+  "warnings": [
+    {
+      "item_id": "X-06",
+      "code": "KEY002",
+      "message": "the UPC check digit is wrong. Check that the UPC was typed correctly. The tool still used it."
+    },
+    {
+      "item_id": "X-07",
+      "code": "KEY003",
+      "message": "recall E-0007 lists a lot range. The tool does not expand ranges. Check by hand."
+    },
+    {
+      "item_id": "X-08",
+      "code": "KEY001",
+      "message": "the UPC is empty or is not 8, 12, 13, or 14 digits, so the tool cannot match it by product code. Compare the name by hand."
+    },
+    {
+      "item_id": "X-13",
+      "code": "KEY003",
+      "message": "recall E-0012 lists a lot range. The tool does not expand ranges. Check by hand."
+    }
+  ],
+  "summary": {
+    "HOLD": 7,
+    "CHECK": 3,
+    "REVIEW": 2,
+    "clear": 1
+  },
+  "note": "A clear result only means no match in the saved data."
+}

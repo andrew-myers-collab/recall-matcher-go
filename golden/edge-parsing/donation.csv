@@ -1,0 +1,16 @@
+item_id,brand,description,upc,lot,best_by
+X-01,Test Kitchen,Lentil Soup 15 oz,099900000500,ef-789,2027-09-09
+X-02,Test Kitchen,Barley 2 lb,099900000517,AB1,
+X-03,Test Kitchen,Rolled Oats 42 oz,099900000524,,2028-05-20
+X-04,Test Kitchen,Rye Crisps 8 oz,099900000531,,
+X-05,Test Kitchen,Fig Bars 10 oz,099900000548,Z9,2027-01-01
+X-06,Test Kitchen,Bean Dip 9 oz,09990000,,
+X-07,Test Kitchen,Salsa Verde 16 oz,0 99900-00055 5,Q-77,
+X-08,Fake Co,Chili Beans 15 oz,,,
+X-09,Test Kitchen,Seaweed Snacks 1 oz,099900000999,,
+"X-10","Test Kitchen","Rice, Brown 2 lb",099900000562,1020,03/01/2027
+X-11,Mock & Sons,Apple Butter 9 oz,099900000579,,
+,,,,,
+
+X-12,Test Kitchen,Lentil Soup 15 oz,099900000500,,
+X-13,Test Kitchen,Corn Flakes 12 oz,099900000586,,

@@ -1,5 +1,7 @@
 # recall-matcher-go
 
+[![ci](https://github.com/andrew-myers-collab/recall-matcher-go/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/recall-matcher-go/actions/workflows/ci.yml)
+
 A Go port of the Python tool `recall-matcher`.
 
 Donated food can be under a public recall, and a volunteer cannot read every recall notice.
